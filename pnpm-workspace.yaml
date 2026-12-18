@@ -3,3 +3,6 @@ allowBuilds:
   bcrypt: true
   esbuild: true
   prisma: true
+overrides:
+  # prisma 7.10.1 (latest stable) pins effect@3.20.0 exactly; GHSA-7589-6fvf-x4pw fixed in 3.22.1
+  'effect@3.20.0': ^3.22.1

@@ -15,7 +15,7 @@
   import BookmarkButton from '$lib/components/BookmarkButton.svelte';
   import { getLanguageConfig } from '$lib/languages';
 
-  let { data } = $props<{ data: PageData }>();
+  let { data }: { data: PageData } = $props();
 
   import { page } from '$app/stores';
   import { goto } from '$app/navigation';
